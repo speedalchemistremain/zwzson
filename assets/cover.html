@@ -1,0 +1,90 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<!-- README 封面源文件。地址 #后面的参数：dark 出深色版，en 出英文版，可以组合，比如 #dark,en。渲染：Chrome headless，窗口 1600x800，--force-device-scale-factor=1.5 截图。 -->
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+  :root { --paper:#F2F0EB; --ink:#0B0B0C; --ink2:#44403C; --muted:#78716C; --line:#D6D3CC; --accent:#FF4F00; }
+  body.dark { --paper:#0B0B0C; --ink:#EDEBE6; --ink2:#B5B0A8; --muted:#7C776F; --line:#26241F; }
+  body:not(.en) [lang="en"], body.en [lang="zh"] { display:none; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:1600px; height:800px; }
+  body { position:relative; overflow:hidden; background:var(--paper); color:var(--ink);
+    font-family:-apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; -webkit-font-smoothing:antialiased; }
+  .mono { font-family:ui-monospace, "SF Mono", Menlo, monospace; }
+  svg.art { position:absolute; inset:0; }
+  header { position:absolute; left:96px; right:96px; top:44px; display:flex; justify-content:space-between; align-items:center;
+    font-size:13px; letter-spacing:.08em; color:var(--muted); }
+  header .brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-transform:uppercase; }
+  header .brand i { width:8px; height:8px; background:var(--accent); }
+  .rule { position:absolute; left:96px; right:96px; height:1px; background:var(--line); }
+  .title { position:absolute; left:96px; top:84px; bottom:96px; width:720px; display:flex; flex-direction:column; justify-content:center; }
+  .big { font-size:164px; font-weight:700; letter-spacing:-.055em; line-height:.9; margin-left:-8px; }
+  .tag { margin-top:26px; font-size:46px; font-weight:600; letter-spacing:-.01em; line-height:1.15; }
+  body.en .tag { letter-spacing:-.025em; }
+  .sub { margin-top:30px; font-size:21px; line-height:1.75; color:var(--ink2); }
+  .caption { position:absolute; right:96px; top:142px; text-align:right; }
+  .caption .fig { display:block; font-size:12px; letter-spacing:.12em; color:var(--muted); margin-bottom:8px; }
+  .caption .name { font-size:19px; color:var(--ink); }
+  .caption .name b { font-weight:600; }
+  .index { position:absolute; left:96px; right:96px; top:730px; display:flex; justify-content:space-between; font-size:13px; letter-spacing:.06em; color:var(--muted); }
+  .ink { fill:var(--ink); } .paper { fill:var(--paper); } .accent { fill:var(--accent); }
+  .leg { fill:none; stroke:var(--ink); stroke-linecap:round; stroke-linejoin:round; }
+  .knock { fill:none; stroke:var(--paper); stroke-linejoin:round; }
+</style></head>
+<body>
+  <svg class="art" width="1600" height="800" viewBox="0 0 1600 800">
+    <!-- Pagu：背着文件夹当壳的寄居蟹。整只放大后站在底线上（y=704）。 -->
+    <g transform="translate(760 704) scale(1.62) translate(-850 -704)">
+      <!-- 腿：前腿向前、中腿向下、后腿向后，脚尖落在底线上 -->
+      <path class="leg" stroke-width="10" d="M 970 664 L 940 656 L 926 704"/>
+      <path class="leg" stroke-width="10" d="M 998 670 L 984 672 L 978 704"/>
+      <path class="leg" stroke-width="10" d="M 1022 664 L 1060 662 L 1070 704"/>
+      <!-- 小钳 -->
+      <path class="leg" stroke-width="11" d="M 962 646 L 922 641"/>
+      <path class="ink" d="M 904 640 L 886.34 630.61 A 20 20 0 1 1 885.73 648.13 Z"/>
+      <!-- 身体 -->
+      <ellipse class="ink" cx="990" cy="640" rx="47" ry="34"/>
+      <!-- 眼柄和眼睛 -->
+      <path class="leg" stroke-width="7" d="M 974 612 L 944 534"/>
+      <path class="leg" stroke-width="7" d="M 992 608 L 986 522"/>
+      <circle class="ink" cx="942" cy="528" r="16"/>
+      <circle class="ink" cx="985" cy="516" r="16"/>
+      <circle class="paper" cx="937" cy="523" r="5.5"/>
+      <circle class="paper" cx="980" cy="511" r="5.5"/>
+      <!-- 大钳：举起来，缺口朝左上 -->
+      <path class="leg" stroke-width="17" d="M 960 630 L 916 588"/>
+      <path class="ink" d="M 894 566 L 875.84 530.36 A 40 40 0 1 1 858.36 547.84 Z"/>
+      <!-- 壳：文件夹背在身上，后端翘起；标签在后上方当壳尖，是唯一的点缀色 -->
+      <g transform="rotate(-8 1030 650)">
+        <path class="knock" stroke-width="12" d="M 1030 524 A 24 24 0 0 1 1054 500 H 1150 L 1170 474 H 1276 A 12 12 0 0 1 1288 486 V 626 A 24 24 0 0 1 1264 650 H 1054 A 24 24 0 0 1 1030 626 Z"/>
+        <path class="ink" d="M 1030 524 A 24 24 0 0 1 1054 500 H 1150 L 1170 474 H 1276 A 12 12 0 0 1 1288 486 V 626 A 24 24 0 0 1 1264 650 H 1054 A 24 24 0 0 1 1030 626 Z"/>
+        <path class="accent" d="M 1150 500 L 1170 474 H 1276 A 12 12 0 0 1 1288 486 V 500 Z"/>
+        <path class="knock" stroke-width="5" d="M 1146 500 H 1292"/>
+        <path class="knock" stroke-width="6" d="M 1026 528 H 1292"/>
+      </g>
+    </g>
+  </svg>
+
+  <header><span class="brand mono"><i></i>T3 Bot Template</span><span class="mono">for T3 Code</span></header>
+  <div class="rule" style="top:84px"></div>
+  <div class="caption">
+    <span class="fig mono">FIG. 01</span>
+    <span class="name" lang="zh"><b>Pagu</b>，一只寄居蟹</span>
+    <span class="name" lang="en"><b>Pagu</b>, the hermit crab</span>
+  </div>
+  <div class="title">
+    <div class="big">T3 Bot</div>
+    <div class="tag" lang="zh">一个文件夹，就是一个 bot。</div>
+    <div class="tag" lang="en">One folder, one bot.</div>
+    <p class="sub" lang="zh">寄居在 T3 Code 里，不改它一行代码。<br>有灵魂，有记忆，每天夜里自己做梦整理。</p>
+    <p class="sub" lang="en">Lives inside T3 Code without changing a line of it.<br>A soul, a memory, and a dream every night.</p>
+  </div>
+  <div class="rule" style="top:704px"></div>
+  <div class="index mono"><span>Bot</span><span>Soul</span><span>Memory</span><span>Dream</span><span>Trigger</span><span>Connector</span><span>Worker</span></div>
+<script>
+  const flags = location.hash.slice(1).split(',');
+  document.body.classList.toggle('dark', flags.includes('dark'));
+  document.body.classList.toggle('en', flags.includes('en'));
+  document.documentElement.lang = flags.includes('en') ? 'en' : 'zh-CN';
+</script>
+</body></html>

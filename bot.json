@@ -1,0 +1,24 @@
+{
+  "templateVersion": "0.1.0",
+  "template": true,
+  "name": "",
+  "owner": "",
+  "timezone": "",
+  "language": "zh-CN",
+  "memory": {
+    "lineCap": 120,
+    "maxLineChars": 280
+  },
+  "dream": {
+    "time": "03:00",
+    "maxRemoveRatio": 0.25,
+    "maxAdds": 5,
+    "maxChars": 40000,
+    "maxThreads": 20
+  },
+  "git": {
+    "autoCommit": true
+  },
+  "tasks": {},
+  "setupComplete": false
+}
